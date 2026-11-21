@@ -25,7 +25,7 @@ public class PlayerController : MonoBehaviour
     {
         Vector2 v = input.Value;
 
-        if(v.magnitude > 1f) v.Normalize();
+        if(v.magnitude > 0.01f) v.Normalize();
         
         animator.SetFloat(SpeedHash, v.magnitude, 0.01f, Time.deltaTime);
         Vector3 fwd = Vector3.ProjectOnPlane(cam.forward, Vector3.up).normalized;
