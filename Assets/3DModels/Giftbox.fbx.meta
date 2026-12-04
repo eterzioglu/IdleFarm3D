@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: a4f56a4b721eeb34cbe1f29d31dbcf7f
+guid: 8d7b83aaeaf171048bcf40f00611898b
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: StickerAtlas
+    second: {fileID: 2100000, guid: 6ce0122dfbdcd194f992931af667f7d9, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
