@@ -5,6 +5,7 @@ public class WorkTask : MonoBehaviour
 {
     [SerializeField] int reward = 10;
     [SerializeField] float duration = 3f;
+    [SerializeField] MoneyPile moneyPile; // Boşsa para direkt GoldManager'a gider
 
     public bool IsRunning { get; private set; }
     public float Progress { get; private set; }
@@ -45,7 +46,10 @@ public class WorkTask : MonoBehaviour
 
     void Complete()
     {
-        GoldManager.Instance.AddGold(reward);
+        if (moneyPile != null)
+            moneyPile.AddMoney(reward);
+        else
+            GoldManager.Instance.AddGold(reward);
         GameLogger.Log($"Task completed! Rewarded {reward} gold.", LogLevel.Info);
         Stop();
     }
